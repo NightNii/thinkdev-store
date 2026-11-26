@@ -59,7 +59,7 @@ async function loadMyOrders() {
         ordersMessage.textContent = "Đang tải lịch sử đơn hàng...";
 
         const response = await fetch(
-            "http://localhost:3000/api/orders/my-orders",
+            "http://https://thinkdev-store-backend-bhded8h0gee6a7b0.koreacentral-01.azurewebsites.net:3000/api/orders/my-orders",
             {
                 method: "GET",
                 headers: {

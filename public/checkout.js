@@ -204,7 +204,7 @@ if (checkoutForm) {
         try {
             // 5. Gửi dữ liệu đến Backend
             const response = await fetch(
-                "http://localhost:3000/api/orders",
+                "http://https://thinkdev-store-backend-bhded8h0gee6a7b0.koreacentral-01.azurewebsites.net:3000/api/orders",
                 {
                     method: "POST",
 

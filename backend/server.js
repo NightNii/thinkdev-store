@@ -5,19 +5,21 @@ const cors = require("cors");
 const { poolPromise } = require("./config/db");
 
 const app = express();
+
 const authRoutes = require("./routes/auth");
 const orderRoutes = require("./routes/orders");
 const productRoutes = require("./routes/products");
 
 app.use(cors());
 app.use(express.json());
+
 app.use("/api/auth", authRoutes);
 app.use("/api/orders", orderRoutes);
-app.use("/api/products", productRoutes);    
+app.use("/api/products", productRoutes);
 
 // Kiểm tra Backend
 app.get("/", (req, res) => {
-    res.send("Backend ThinhDev Store đang hoạt động!");
+    res.send("Backend ThinkDev Store đang hoạt động!");
 });
 
 // Kiểm tra kết nối Database
@@ -34,7 +36,7 @@ app.get("/api/test-db", async (req, res) => {
             database: result.recordset[0].databaseName
         });
     } catch (error) {
-        console.error(error);
+        console.error("Lỗi Database:", error);
 
         res.status(500).json({
             message: "Không thể kết nối Database!"
@@ -43,18 +45,17 @@ app.get("/api/test-db", async (req, res) => {
 });
 
 // Khởi động Server
-async function startServer() {
-    try {
-        await poolPromise;
+const PORT = process.env.PORT || 3000;
 
-        const PORT = process.env.PORT || 3000;
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Backend đang chạy tại cổng ${PORT}`);
+});
 
-        app.listen(PORT, () => {
-            console.log(`Backend đang chạy tại http://localhost:${PORT}`);
-        });
-    } catch (error) {
-        console.error("Không thể khởi động Backend!");
-    }
-}
-
-startServer();
+// Kiểm tra kết nối SQL Server
+poolPromise
+    .then(() => {
+        console.log("Kết nối SQL Server thành công!");
+    })
+    .catch((error) => {
+        console.error("Lỗi kết nối SQL Server:", error);
+    });

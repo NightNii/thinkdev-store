@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    />
+    <title>ThinhDev Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="header">
+      <a href="#"><img src="img/img/logo.png" class="logo" /></a>
+
+      <div>
+        <ul id="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+<li>
+        <a href="my-orders.html">Đơn hàng của tôi</a>
+    </li>
+
+    <!-- Chỉ Admin mới nhìn thấy -->
+    <li id="admin-nav" style="display: none;">
+        <a href="admin.html">Admin</a>
+    </li>
+
+    <!-- Đăng nhập -->
+    <li id="login-nav">
+        <a href="login.html">
+            <i class="fa-solid fa-user"></i>
+            Đăng nhập
+        </a>
+    </li>
+
+    <!-- Đăng ký -->
+    <li id="register-nav">
+        <a href="register.html">Đăng ký</a>
+    </li>
+
+    <!-- Tên tài khoản -->
+    <li id="user-nav" style="display: none;">
+        <a href="#" id="user-name">
+            <i class="fa-solid fa-user"></i>
+            Xin chào!
+        </a>
+    </li>
+
+    <!-- Đăng xuất -->
+    <li id="logout-nav" style="display: none;">
+        <a href="#" id="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Đăng xuất
+        </a>
+    </li>
+
+    <!-- Giỏ hàng -->
+    <li id="lg-bag">
+        <a href="cart.html">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+    </li>
+
+    <a href="#" id="close">
+        <i class="fa-solid fa-xmark"></i>
+    </a>
+</ul>
+      </div>
+
+      <div id="mobie">
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        <i id="bar" class="fas fa-outdent"></i>
+      </div>
+    </section>
+
+    <!--home page-->
+    <section id="page-header" class="about-header">
+      <h2>#vechungtoi</h2>
+      <p>ThinhDev Store</p>
+    </section>
+
+    <!-- about page -->
+     <section id="about-head" class="section-p1">
+        <img src="img/img/about/a6.jpg" alt="">
+
+        <div>
+            <h2>Chúng tôi là ai?</h2>
+            <p>ThinhDev Store chúng tôi bán những thứ khách hàng cần</p>
+            
+            <abbr title="">ThinhDev Store là website bán hàng thời trang trực tuyến, chuyên cung cấp các sản phẩm quần áo với kiểu dáng trẻ trung, hiện đại và hợp xu hướng. Website mang đến trải nghiệm mua sắm tiện lợi, giúp khách hàng dễ dàng xem thông tin, hình ảnh chi tiết sản phẩm và lựa chọn những mặt hàng phù hợp với sở thích. Với giao diện thân thiện, dễ sử dụng, ThinhDev Store hướng đến việc xây dựng một không gian mua sắm trực tuyến đơn giản, nhanh chóng và hiệu quả.</abbr>
+
+            <br><br>
+            <marquee bgcolor="#ccc" loop="-1" scollamount="5" width="100%">Chào mừng bạn đến với shop bán hàng của chúng tôi</marquee>
+        </div>
+
+     </section>
+
+     <!-- about app -->
+      <section id="about-app" class="section-p1">
+        <h1>Tải xuống <a href="#">Ứng dụng</a> của chúng tôi</h1>
+        <div class="video">
+            <video src="img/img/about/1.mp4"></video>
+        </div>
+      </section>
+
+       <!--Feature-->
+    <section id="feature" class="section-p1">
+      <div class="fe-box">
+        <img src="img/img/features/f1.png" />
+        <h6>Miễn phí vận chuyển</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f2.png" />
+        <h6>Đặt hành trực tuyến</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f3.png" />
+        <h6>Tiết kiệm tiền</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f4.png" />
+        <h6>Khuyến mãi</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f5.png" />
+        <h6>Bán vui vẻ</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f6.png" />
+        <h6>Hỗ trợ 47/7</h6>
+      </div>
+    </section>
+
+    <!-- new letter -->
+    <section id="newsletter" class="section-p1 section-m1">
+      <div class="newstext">
+        <h4>Đăng ký nhận bản tin</h4>
+        <p>
+          Nhận thông tin cập nhật qua Email về cửa hàng mới nhất của chúng tôi
+          và <span>các ưu đãi đặc biệt</span>
+        </p>
+      </div>
+      <div class="form">
+        <input type="text" placeholder="Your email address" />
+        <button class="normal">Đăng ký</button>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer id="section-p1">
+      <div class="col">
+        <img class="logo" src="img/img/logo.png" />
+        <h4>Thông Tin Liên Hệ</h4>
+        <p><strong>Địa chỉ: </strong>VietNam, ThaiNguyen, Phan Dinh Phung</p>
+        <p><strong>Số điện thoại</strong>+098757698 / (+81) 32 2342 198</p>
+        <p><strong>Giờ: </strong>9:00 - 16:00, Mon - Sat</p>
+        <div class="follow">
+          <h4>Theo chúng tôi</h4>
+          <div class="icon">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-pinterest-p"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <h4>Liên Hệ</h4>
+        <a href="#">Về chúng tôi</a>
+        <a href="#">Thông tin giao hàng</a>
+        <a href="#">Chính sách bảo mật</a>
+        <a href="#">Điều khoản & Điều kiện</a>
+        <a href="#">Liên hệ chúng tôi</a>
+      </div>
+
+      <div class="col">
+        <h4>Tài khoản của chúng tôi</h4>
+        <a href="#">Đăng nhập</a>
+        <a href="#">Xem giỏ hàng</a>
+        <a href="#">Sản phẩm yêu thích</a>
+        <a href="#">Theo dõi đơn hàng của chúng tôi</a>
+        <a href="#">Hỗ trợ</a>
+      </div>
+
+      <div class="col install">
+        <h4>Tải ứng dụng</h4>
+        <p>Từ App Store hoặc Google Play</p>
+        <div class="row">
+          <img src="img/img/pay/app.jpg" alt="" />
+          <img src="img/img/pay/play.jpg" alt="" />
+        </div>
+        <p>Cổng thanh toán an toàn</p>
+        <img src="img/img/pay/pay.png" alt="" />
+      </div>
+
+      <div class="coppyright">
+        <p>© 2026, ThinhDev</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="auth-ui.js"></script>
+  </body>
+</html>

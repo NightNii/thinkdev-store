@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    />
+    <title>ThinhDev Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="header">
+      <a href="#"><img src="img/img/logo.png" class="logo" /></a>
+
+      <div>
+        <ul id="navbar">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+        <a href="my-orders.html">Đơn hàng của tôi</a>
+    </li>
+
+    <!-- Chỉ Admin mới nhìn thấy -->
+    <li id="admin-nav" style="display: none;">
+        <a href="admin.html">Admin</a>
+    </li>
+
+    <!-- Đăng nhập -->
+    <li id="login-nav">
+        <a href="login.html">
+            <i class="fa-solid fa-user"></i>
+            Đăng nhập
+        </a>
+    </li>
+
+    <!-- Đăng ký -->
+    <li id="register-nav">
+        <a href="register.html">Đăng ký</a>
+    </li>
+
+    <!-- Tên tài khoản -->
+    <li id="user-nav" style="display: none;">
+        <a href="#" id="user-name">
+            <i class="fa-solid fa-user"></i>
+            Xin chào!
+        </a>
+    </li>
+
+    <!-- Đăng xuất -->
+    <li id="logout-nav" style="display: none;">
+        <a href="#" id="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Đăng xuất
+        </a>
+    </li>
+
+    <!-- Giỏ hàng -->
+    <li id="lg-bag">
+        <a href="cart.html">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+    </li>
+
+    <a href="#" id="close">
+        <i class="fa-solid fa-xmark"></i>
+    </a>
+</ul>
+      </div>
+
+      <div id="mobie">
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        <i id="bar" class="fas fa-outdent"></i>
+      </div>
+    </section>
+
+    <!--home page-->
+    <section id="hero">
+      <h4>Giao dịch trong Ưu đãi</h4>
+      <h2>Ưu đãi siêu giá trị</h2>
+      <h1>Trên tất cả sản phẩm</h1>
+      <p>Tiết kiệm nhiều hơn với phiếu giảm giá & giảm giá tới 70%</p>
+      <button>Mua Ngay</button>
+    </section>
+
+    <!--Feature-->
+    <section id="feature" class="section-p1">
+      <div class="fe-box">
+        <img src="img/img/features/f1.png" />
+        <h6>Miễn phí vận chuyển</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f2.png" />
+        <h6>Đặt hành trực tuyến</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f3.png" />
+        <h6>Tiết kiệm tiền</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f4.png" />
+        <h6>Khuyến mãi</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f5.png" />
+        <h6>Bán vui vẻ</h6>
+      </div>
+      <div class="fe-box">
+        <img src="img/img/features/f6.png" />
+        <h6>Hỗ trợ 47/7</h6>
+      </div>
+    </section>
+
+    <!-- Product -->
+    <section id="product1" class="section-p1">
+      <h2>Sản Phẩm Nổi Bật</h2>
+      <p>Bộ Sưu Tập Mùa Hè Thiết Kế Hiện Đại</p>
+
+      <div class="pro-container">
+        <div class="pro" data-product-id="SP001" 
+       onclick="window.location.href='sproduct.html?id=SP001';">
+    <img src="img/img/products/f1.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP001">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP002"
+         onclick="window.location.href='sproduct.html?id=SP002';">
+    <img src="img/img/products/f2.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP002">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP003"
+         onclick="window.location.href='sproduct.html?id=SP003';">
+    <img src="img/img/products/f3.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP003">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP004"
+         onclick="window.location.href='sproduct.html?id=SP004';">
+    <img src="img/img/products/f4.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP004">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP005"
+         onclick="window.location.href='sproduct.html?id=SP005';">
+    <img src="img/img/products/f5.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP005">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP006"
+         onclick="window.location.href='sproduct.html?id=SP006';">
+    <img src="img/img/products/f6.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP006">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP007"
+         onclick="window.location.href='sproduct.html?id=SP007';">
+    <img src="img/img/products/f7.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP007">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP008"
+         onclick="window.location.href='sproduct.html?id=SP008';">
+    <img src="img/img/products/f8.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP008">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner small -->
+    <section id="banner" class="section-p1">
+      <h4>Dịch vụ sửa chữa</h4>
+      <h2>Lên đến <span> Giảm 70% </span> Tất cả áo phông và phụ kiện</h2>
+      <button class="normal">Tìm hiểu thêm</button>
+    </section>
+
+    <!-- new product -->
+    <section id="product1" class="section-p1">
+      <h2>Hàng mới về</h2>
+      <p>Bộ sưu tập mùa hè thiết kế hiện đại</p>
+
+      <div class="pro-container">
+        <div class="pro" data-product-id="SP009"
+         onclick="window.location.href='sproduct.html?id=SP009';">
+    <img src="img/img/products/N1.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+         <a href="sproduct.html?id=SP009">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP010"
+         onclick="window.location.href='sproduct.html?id=SP010';">
+    <img src="img/img/products/N2.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP010">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP011"
+         onclick="window.location.href='sproduct.html?id=SP011';">
+    <img src="img/img/products/N3.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP011">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP012"
+         onclick="window.location.href='sproduct.html?id=SP012';">
+    <img src="img/img/products/N4.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP012">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP013"
+         onclick="window.location.href='sproduct.html?id=SP013';">
+    <img src="img/img/products/N5.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP013">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP014"
+         onclick="window.location.href='sproduct.html?id=SP014';">
+    <img src="img/img/products/N6.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP014">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP015"
+         onclick="window.location.href='sproduct.html?id=SP015';">
+    <img src="img/img/products/N7.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP015">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+
+        <div class="pro" data-product-id="SP016"
+         onclick="window.location.href='sproduct.html?id=SP016';">
+    <img src="img/img/products/N8.jpg" alt="" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Carton Asttrount T-shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>$78</h4>
+          </div>
+          <a href="sproduct.html?id=SP016">
+    <i class="fa-solid fa-cart-plus cart"></i>
+</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- small 2 banner -->
+    <section id="sm-banner" class="section-p1">
+      <div class="banner-box">
+        <h4>Ưu đãi lớn</h4>
+        <h2>Mua 1 tặng 1</h2>
+        <span>Chiếc váy cổ điển đẹp nhất đang được bán tại ThinhDev Store</span>
+        <button class="white">Tìm hiểu thêm</button>
+      </div>
+      <div class="banner-box banner-box2">
+        <h4>Đông / Xuân</h4>
+        <h2>Mùa sắp tới</h2>
+        <span>Chiếc váy cổ điển đẹp nhất đang được bán tại ThinhDev Store</span>
+        <button class="white">Tìm hiểu thêm</button>
+      </div>
+    </section>
+
+    <!-- Small 3 banner -->
+    <section id="banner3">
+      <div class="banner-box">
+        <h2>MÙA GIẢM GIÁ</h2>
+        <h3>Bộ sưu tập mùa đông giảm 50%</h3>
+      </div>
+      <div class="banner-box banner-box2">
+        <h2>BỘ SƯU TẬP GIÀY DÉP</h2>
+        <h3>Xuân / Hè</h3>
+      </div>
+      <div class="banner-box banner-box3">
+        <h2>ÁO PHÔNG</h2>
+        <h3>Bản in đẹp</h3>
+      </div>
+    </section>
+
+    <!-- new letter -->
+    <section id="newsletter" class="section-p1 section-m1">
+      <div class="newstext">
+        <h4>Đăng ký nhận bản tin</h4>
+        <p>
+          Nhận thông tin cập nhật qua Email về cửa hàng mới nhất của chúng tôi
+          và <span>các ưu đãi đặc biệt</span>
+        </p>
+      </div>
+      <div class="form">
+        <input type="text" placeholder="Your email address" />
+        <button class="normal">Đăng ký</button>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer id="section-p1">
+      <div class="col">
+        <img class="logo" src="img/img/logo.png" />
+        <h4>Thông Tin Liên Hệ</h4>
+        <p><strong>Địa chỉ: </strong>VietNam, ThaiNguyen, Phan Dinh Phung</p>
+        <p><strong>Số điện thoại</strong>+098757698 / (+81) 32 2342 198</p>
+        <p><strong>Giờ: </strong>9:00 - 16:00, Mon - Sat</p>
+        <div class="follow">
+          <h4>Theo chúng tôi</h4>
+          <div class="icon">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-pinterest-p"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <h4>Liên Hệ</h4>
+        <a href="#">Về chúng tôi</a>
+        <a href="#">Thông tin giao hàng</a>
+        <a href="#">Chính sách bảo mật</a>
+        <a href="#">Điều khoản & Điều kiện</a>
+        <a href="#">Liên hệ chúng tôi</a>
+      </div>
+
+      <div class="col">
+        <h4>Tài khoản của chúng tôi</h4>
+        <a href="#">Đăng nhập</a>
+        <a href="#">Xem giỏ hàng</a>
+        <a href="#">Sản phẩm yêu thích</a>
+        <a href="#">Theo dõi đơn hàng của chúng tôi</a>
+        <a href="#">Hỗ trợ</a>
+      </div>
+
+      <div class="col install">
+        <h4>Tải ứng dụng</h4>
+        <p>Từ App Store hoặc Google Play</p>
+        <div class="row">
+          <img src="img/img/pay/app.jpg" alt="" />
+          <img src="img/img/pay/play.jpg" alt="" />
+        </div>
+        <p>Cổng thanh toán an toàn</p>
+        <img src="img/img/pay/pay.png" alt="" />
+      </div>
+
+      <div class="coppyright">
+        <p>© 2026, ThinhDev</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="auth-ui.js"></script>
+  </body>
+</html>

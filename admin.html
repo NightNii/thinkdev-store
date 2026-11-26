@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản trị - ThinhDev Store</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header class="admin-header">
+        <div class="admin-logo">
+            <i class="fa-solid fa-store"></i>
+            ThinhDev Store
+            <span>ADMIN</span>
+        </div>
+
+        <div class="admin-account">
+            <span id="adminName">Quản trị viên</span>
+            <button id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Đăng xuất
+            </button>
+        </div>
+    </header>
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <h3>QUẢN LÝ</h3>
+
+            <a href="#dashboard" class="menu-item active" data-section="dashboard">
+                <i class="fa-solid fa-chart-line"></i>
+                Tổng quan
+            </a>
+
+            <a href="#orders" class="menu-item" data-section="orders">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Quản lý đơn hàng
+            </a>
+
+            <a href="#users" class="menu-item" data-section="users">
+                <i class="fa-solid fa-users"></i>
+                Quản lý tài khoản
+            </a>
+
+            <a href="#products" class="menu-item" data-section="products">
+                <i class="fa-solid fa-box"></i>
+                Quản lý sản phẩm
+            </a>
+
+            <a href="index.html" class="menu-item">
+                <i class="fa-solid fa-house"></i>
+                Về cửa hàng
+            </a>
+        </aside>
+
+        <main class="admin-content">
+
+            <div id="adminMessage"></div>
+
+            <!-- TỔNG QUAN -->
+            <section id="dashboard" class="admin-section">
+                <h2>Tổng quan cửa hàng</h2>
+                <p class="section-description">
+                    Thống kê hoạt động của ThinhDev Store
+                </p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                        <div>
+                            <p>Tổng đơn hàng</p>
+                            <h3 id="totalOrders">0</h3>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <div>
+                            <p>Tài khoản</p>
+                            <h3 id="totalUsers">0</h3>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <p>Đơn chờ xác nhận</p>
+                            <h3 id="pendingOrders">0</h3>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <i class="fa-solid fa-money-bill-wave"></i>
+                        </div>
+                        <div>
+                            <p>Doanh thu đơn đã giao</p>
+                            <h3 id="totalRevenue">0 ₫</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-note">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Số liệu được lấy trực tiếp từ Backend và SQL Server.
+                </div>
+            </section>
+
+            <!-- QUẢN LÝ ĐƠN HÀNG -->
+            <section id="orders" class="admin-section" hidden>
+                <h2>Quản lý đơn hàng</h2>
+                <p class="section-description">
+                    Xem và cập nhật trạng thái các đơn hàng
+                </p>
+
+                <div id="ordersMessage"></div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Mã đơn</th>
+                                <th>Khách hàng</th>
+                                <th>Ngày đặt</th>
+                                <th>Tổng tiền</th>
+                                <th>Trạng thái</th>
+                                <th>Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ordersTableBody">
+                            <tr>
+                                <td colspan="6">Đang tải đơn hàng...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- QUẢN LÝ TÀI KHOẢN -->
+            <section id="users" class="admin-section" hidden>
+                <h2>Quản lý tài khoản</h2>
+                <p class="section-description">
+                    Danh sách tài khoản đã đăng ký
+                </p>
+
+                <div id="usersMessage"></div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Họ tên</th>
+                                <th>Email</th>
+                                <th>Số điện thoại</th>
+                                <th>Quyền</th>
+                                <th>Ngày tạo</th>
+                            </tr>
+                        </thead>
+                        <tbody id="usersTableBody">
+                            <tr>
+                                <td colspan="6">Đang tải tài khoản...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+<!-- QUẢN LÝ SẢN PHẨM -->
+<section id="products" class="admin-section" hidden>
+    <h2>Quản lý sản phẩm</h2>
+
+    <p class="section-description">
+        Thêm, sửa và xóa sản phẩm trong cửa hàng
+    </p>
+
+    <div id="productsMessage"></div>
+
+    <button class="action-btn" id="addProductBtn">
+        <i class="fa-solid fa-plus"></i>
+        Thêm sản phẩm
+    </button>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Mã SP</th>
+                    <th>Hình ảnh</th>
+                    <th>Tên sản phẩm</th>
+                    <th>Thương hiệu</th>
+                    <th>Giá</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+
+            <tbody id="productsTableBody">
+                <tr>
+                    <td colspan="6">Chưa tải sản phẩm...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+        </main>
+    </div>
+
+    <!-- HỘP CHI TIẾT ĐƠN HÀNG -->
+    <div id="orderModal" class="modal" hidden>
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h2>Chi tiết đơn hàng</h2>
+            <div id="orderDetailContent"></div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh toán - ThinhDev Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section id="header">
+      <a href="#"><img src="img/img/logo.png" class="logo" /></a>
+
+      <div>
+        <ul id="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+
+<li>
+        <a href="my-orders.html">Đơn hàng của tôi</a>
+    </li>
+
+    <!-- Chỉ Admin mới nhìn thấy -->
+    <li id="admin-nav" style="display: none;">
+        <a href="admin.html">Admin</a>
+    </li>
+
+    <!-- Đăng nhập -->
+    <li id="login-nav">
+        <a href="login.html">
+            <i class="fa-solid fa-user"></i>
+            Đăng nhập
+        </a>
+    </li>
+
+    <!-- Đăng ký -->
+    <li id="register-nav">
+        <a href="register.html">Đăng ký</a>
+    </li>
+
+    <!-- Tên tài khoản -->
+    <li id="user-nav" style="display: none;">
+        <a href="#" id="user-name">
+            <i class="fa-solid fa-user"></i>
+            Xin chào!
+        </a>
+    </li>
+
+    <!-- Đăng xuất -->
+    <li id="logout-nav" style="display: none;">
+        <a href="#" id="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Đăng xuất
+        </a>
+    </li>
+
+    <!-- Giỏ hàng -->
+    <li id="lg-bag">
+        <a href="cart.html">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+    </li>
+
+    <a href="#" id="close">
+        <i class="fa-solid fa-xmark"></i>
+    </a>
+</ul>
+      </div>
+
+      <div id="mobie">
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        <i id="bar" class="fas fa-outdent"></i>
+      </div>
+    </section>
+
+    <section id="page-header">
+        <h2>Thanh toán</h2>
+        <p>Hoàn tất thông tin để đặt hàng</p>
+    </section>
+
+    <section id="checkout" class="section-p1">
+
+        <div class="checkout-container">
+
+            <!-- THÔNG TIN NHẬN HÀNG -->
+            <div class="checkout-info">
+                <h2>Thông tin nhận hàng</h2>
+
+                <form id="checkoutForm">
+
+                    <label for="fullname">Họ và tên</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        placeholder="Nhập họ và tên"
+                        required
+                    >
+
+                    <label for="phone">Số điện thoại</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Nhập số điện thoại"
+                        required
+                    >
+
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Nhập email"
+                        required
+                    >
+
+                    <label for="address">Địa chỉ nhận hàng</label>
+                    <input
+                        type="text"
+                        id="address"
+                        placeholder="Số nhà, đường, phường/xã..."
+                        required
+                    >
+
+                    <label for="note">Ghi chú</label>
+                    <textarea
+                        id="note"
+                        placeholder="Ghi chú cho người bán"
+                    ></textarea>
+
+                    <button type="submit" class="normal">
+                        Xác nhận đặt hàng
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- TÓM TẮT ĐƠN HÀNG -->
+            <div class="checkout-summary">
+                <h2>Đơn hàng của bạn</h2>
+
+                <div id="checkoutItems">
+                    <!-- Danh sách sản phẩm sẽ được hiển thị bằng JavaScript -->
+                </div>
+
+                <div class="checkout-total">
+                    <p>Tổng tiền:</p>
+                    <strong id="checkoutTotal">0đ</strong>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="auth-ui.js"></script>
+    <script src="checkout.js"></script>
+
+</body>
+</html>

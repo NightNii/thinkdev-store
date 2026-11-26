@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Đăng nhập - ThinhDev Store</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <section id="header">
+        <a href="index.html">
+            <img src="img/img/logo.png" class="logo">
+        </a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li>
+        <a href="my-orders.html">Đơn hàng của tôi</a>
+    </li>
+
+    <!-- Chỉ Admin mới nhìn thấy -->
+    <li id="admin-nav" style="display: none;">
+        <a href="admin.html">Admin</a>
+    </li>
+
+    <!-- Đăng nhập -->
+    <li id="login-nav">
+        <a href="login.html">
+            <i class="fa-solid fa-user"></i>
+            Đăng nhập
+        </a>
+    </li>
+
+    <!-- Đăng ký -->
+    <li id="register-nav">
+        <a href="register.html">Đăng ký</a>
+    </li>
+
+    <!-- Tên tài khoản -->
+    <li id="user-nav" style="display: none;">
+        <a href="#" id="user-name">
+            <i class="fa-solid fa-user"></i>
+            Xin chào!
+        </a>
+    </li>
+
+    <!-- Đăng xuất -->
+    <li id="logout-nav" style="display: none;">
+        <a href="#" id="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Đăng xuất
+        </a>
+    </li>
+
+    <!-- Giỏ hàng -->
+    <li id="lg-bag">
+        <a href="cart.html">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+    </li>
+
+    <a href="#" id="close">
+        <i class="fa-solid fa-xmark"></i>
+    </a>
+</ul>
+        </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section id="register-section">
+
+        <div class="register-container">
+
+            <h2>ĐĂNG NHẬP</h2>
+
+            <p>Chào mừng bạn quay trở lại ThinhDev Store</p>
+
+            <form id="loginForm">
+
+                <div class="register-input">
+                    <label>Email</label>
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Nhập email"
+                        required>
+                </div>
+
+                <div class="register-input">
+                    <label>Mật khẩu</label>
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Nhập mật khẩu"
+                        required>
+                </div>
+
+                <button type="submit" class="normal">
+                    Đăng nhập
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+            <div class="register-login">
+                Chưa có tài khoản?
+                <a href="register.html">Đăng ký ngay</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="section-p1">
+        <div class="col">
+            <img class="logo" src="img/img/logo.png">
+            <h4>Thông Tin Liên Hệ</h4>
+            <p><strong>Địa chỉ:</strong> VietNam, ThaiNguyen</p>
+            <p><strong>Số điện thoại:</strong> +098757698</p>
+        </div>
+
+        <div class="col">
+            <h4>Tài khoản</h4>
+            <a href="login.html">Đăng nhập</a>
+            <a href="register.html">Đăng ký</a>
+            <a href="cart.html">Xem giỏ hàng</a>
+        </div>
+
+        <div class="coppyright">
+            <p>© 2026, ThinhDev</p>
+        </div>
+    </footer>
+
+    <script src="login.js"></script>
+    <script src="script.js"></script>
+    <script src="auth-ui.js"></script>
+</body>
+</html>

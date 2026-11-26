@@ -26,7 +26,7 @@ if (loginForm) {
             message.style.color = "blue";
 
             const response = await fetch(
-                "http://https://thinkdev-store-backend-bhded8h0gee6a7b0.koreacentral-01.azurewebsites.net:3000/api/auth/login",
+                "https://thinkdev-store-backend-bhded8h0gee6a7b0.koreacentral-01.azurewebsites.net/api/auth/login",
                 {
                     method: "POST",
                     headers: {

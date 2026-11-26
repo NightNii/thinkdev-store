@@ -1,5 +1,5 @@
 
-const API_URL = "http://https://thinkdev-store-backend-bhded8h0gee6a7b0.koreacentral-01.azurewebsites.net:3000/api";
+const API_URL = "https://thinkdev-store-backend-bhded8h0gee6a7b0.koreacentral-01.azurewebsites.net/api";
 
 // Lấy ID sản phẩm trên URL
 const params = new URLSearchParams(window.location.search);

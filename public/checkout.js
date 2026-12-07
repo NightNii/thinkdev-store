@@ -204,7 +204,7 @@ if (checkoutForm) {
         try {
             // 5. Gửi dữ liệu đến Backend
             const response = await fetch(
-                "https://thinkdev-store-backend-bhded8h0gee6a7b0.koreacentral-01.azurewebsites.net/api/orders",
+                "https://thinkdev-store-backend2026-gyhfb2gndjayfpez.eastasia-01.azurewebsites.net/api/orders",
                 {
                     method: "POST",
 

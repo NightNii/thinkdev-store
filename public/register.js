@@ -61,7 +61,7 @@ if (registerForm) {
             message.style.color = "blue";
 
             const response = await fetch(
-                "https://thinkdev-store-backend-bhded8h0gee6a7b0.koreacentral-01.azurewebsites.net/api/auth/register",
+                "https://thinkdev-store-backend2026-gyhfb2gndjayfpez.eastasia-01.azurewebsites.net/api/auth/register",
                 {
                     method: "POST",
                     headers: {

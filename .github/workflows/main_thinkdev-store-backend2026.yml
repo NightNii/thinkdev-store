@@ -24,7 +24,6 @@ jobs:
           node-version: '22.x'
 
       - name: npm install, build, and test
-        working-directory: ./backend
         run: |
           npm install
           npm run build --if-present
@@ -34,7 +33,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: node-app
-          path: ./backend
+          path: .
 
   deploy:
     runs-on: ubuntu-latest
@@ -52,9 +51,9 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_9E17DCDAE5424579A602C67BA4743528 }}
-          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_A9918E37F3384D5CA93CBB2665744D78 }}
-          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_D775FEB922E44EF992F821023E7B7EF2 }}
+          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_5ADA6E572DC344B2B32728A6BA8426D4 }}
+          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_BEC812BC10B645C18F8B3AEC2413A63F }}
+          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_66FBA66704624864A282EEFEE0437617 }}
 
       - name: 'Deploy to Azure Web App'
         id: deploy-to-webapp

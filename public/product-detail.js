@@ -9,7 +9,7 @@ const productId = params.get("id");
 // Lấy sản phẩm từ Backend
 async function loadProductDetail() {
     try {
-        const response = await fetch(`${API_URL}/products`);
+        const response = await fetch(`${API_URL}/api/products`);
         const data = await response.json();
 
         if (!response.ok) {
@@ -17,7 +17,9 @@ async function loadProductDetail() {
         }
 
         // Tìm sản phẩm theo ID
-        const products = data.products || [];
+        const products = Array.isArray(data)
+            ? data
+            : (data.products || []);
         const product = products.find(item => item.id === productId);
 
         if (!product) {

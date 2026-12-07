@@ -1,14 +1,15 @@
+require("dotenv").config();
 const sql = require("mssql");
 
 const config = {
-    server: "thinkdev-store-sql2026.database.windows.net",
-    database: "ThinkDevStoreDB",
-    user: "thinkdevadmin@thinkdev-store-sql2026",
-    password: "",
-    port: 1433,
+    server: process.env.DB_SERVER,
+    database: process.env.DB_DATABASE,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    port: Number(process.env.DB_PORT || 1433),
     options: {
-        encrypt: true,
-        trustServerCertificate: false
+        encrypt: process.env.DB_SERVER !== "localhost",
+        trustServerCertificate: process.env.DB_SERVER === "localhost"
     }
 };
 
